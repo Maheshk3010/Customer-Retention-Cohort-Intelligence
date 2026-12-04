@@ -1,0 +1,4 @@
+group,customers,repeat_customers,repeat_rate,repeat_rate_if_counting_invoices,median_days_to_second_purchase,median_purchase_days
+All customers,5817,4118,0.7079,0.7181,64.0,3.0
+International,509,356,0.6994,0.7073,69.0,3.0
+United Kingdom,5308,3762,0.7087,0.7191,63.0,3.0

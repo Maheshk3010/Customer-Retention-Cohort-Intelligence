@@ -1,0 +1,4 @@
+calendar_window,q4_active,q4_customers,q4_share,summer_active,summer_customers,summer_share,z,p_value,significant_at_5pct
+Jan-Mar 2011,219,1015,0.2158,144,616,0.2338,-0.85,0.397,False
+Apr-Jun 2011,249,1015,0.2453,167,616,0.2711,-1.16,0.247,False
+Sep-Nov 2011,389,1015,0.3833,216,616,0.3506,1.32,0.186,False

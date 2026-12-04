@@ -1,0 +1,9 @@
+rule,rows_removed,rows_left
+Raw rows,0,1067371
+Exact duplicate rows,34335,1033036
+Missing Customer ID,235151,797885
+Non-merchandise stock code,3660,794225
+Price <= 0,60,794165
+Quantity <= 0 on a non-cancellation invoice,0,794165
+Outside full-month window (December 2011 has only 9 days),17310,776855
+Clean rows (purchases + cancellations),0,776855

@@ -1,0 +1,2 @@
+customers_returned_within_12m,median_first_month_gbp_returned,customers_not_returned,median_first_month_gbp_not_returned,difference_gbp,ci95_low_gbp,ci95_high_gbp
+2300,317.13,987,239.12,78.01,60.19,94.85

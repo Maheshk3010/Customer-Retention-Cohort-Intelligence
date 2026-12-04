@@ -1,0 +1,62 @@
+{
+  "clean_rows": 776855,
+  "customers": 5817,
+  "net_revenue_all_lines_gbp": 16020477.27,
+  "net_revenue_analysed_customers_gbp": 16021883.4,
+  "customers_without_active_month": 30,
+  "month1_retention": 0.2067,
+  "month3_retention": 0.2098,
+  "month6_retention": 0.1844,
+  "retention_low_months_9_to_11": 0.1417,
+  "month12_retention": 0.1844,
+  "sep_nov_2010_cohorts_m11": 0.1299,
+  "sep_nov_2010_cohorts_m12": 0.2236,
+  "new_customers_jan_nov_2010": 3287,
+  "new_customers_jan_nov_2011": 1512,
+  "new_customers_sep_nov_2010": 939,
+  "new_customers_sep_nov_2011": 599,
+  "returning_customers_sep_nov_2010": 3277,
+  "returning_customers_sep_nov_2011": 3659,
+  "returning_customer_months_jan_nov_2010": 8184,
+  "returning_customer_months_jan_nov_2011": 9956,
+  "peak_months": [
+    "2011-11",
+    "2010-11"
+  ],
+  "peak_active_customers": [
+    1653,
+    1599
+  ],
+  "rev_per_active_m0": 453.49,
+  "rev_per_active_m12": 657.09,
+  "season_test_q4_share": 0.2158,
+  "season_test_summer_share": 0.2338,
+  "season_test_p_value": 0.397,
+  "existing_customers_month3_retention": 0.4257,
+  "new_2010_cohorts_month3_retention": 0.2114,
+  "first_spend_returned_median": 317.13,
+  "first_spend_not_returned_median": 239.12,
+  "first_spend_ci95": [
+    60.19,
+    94.85
+  ],
+  "yoy_retention": 0.6377,
+  "yoy_retained": 2697,
+  "yoy_year1": 4229,
+  "yoy_new_year2": 1588,
+  "repeat_rate": 0.7079,
+  "repeat_rate_if_counting_invoices": 0.7181,
+  "median_days_to_second_purchase": 64.0,
+  "lapsed_180d_share": 0.4085,
+  "champions_customers": 735,
+  "champions_customer_share": 0.1264,
+  "champions_revenue_share": 0.5082,
+  "champions_loyal_customer_share": 0.3007,
+  "champions_loyal_revenue_share": 0.7813,
+  "at_risk_cannot_lose_customers": 645,
+  "at_risk_cannot_lose_revenue_gbp": 1287916.59,
+  "at_risk_cannot_lose_median_recency": [
+    303.0,
+    359.0
+  ]
+}

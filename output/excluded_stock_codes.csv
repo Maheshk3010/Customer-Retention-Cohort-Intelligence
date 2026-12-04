@@ -1,0 +1,13 @@
+StockCode,rows,example_description
+POST,1983,POSTAGE
+M,1085,Manual
+C2,254,CARRIAGE
+D,170,Discount
+ADJUST,61,Adjustment by john on 26/01/2010 16
+BANK CHARGES,37, Bank Charges
+PADS,19,PADS TO MATCH ALL CUSHIONS
+DOT,16,DOTCOM POSTAGE
+CRUK,16,CRUK Commission
+TEST001,15,This is a test product.
+ADJUST2,3,Adjustment by Peter on Jun 25 2010 
+TEST002,1,This is a test product.
